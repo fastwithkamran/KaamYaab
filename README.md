@@ -34,7 +34,8 @@ To make it as easy as possible to evaluate and test the KaamYaab application, we
 ## 📖 Table of Contents
 
 1. [Project Overview](#1-project-overview)
-2. [Multi-Agent Architecture](#2-multi-agent-architecture)
+2. [Screenshots](#screenshots)
+3. [Multi-Agent Architecture](#2-multi-agent-architecture)
 3. [Core Multi-Agent Ecosystem](#3-core-multi-agent-ecosystem)
 4. [Tech Stack & APIs](#4-tech-stack-&-apis)
 5. [Folder Structure](#5-folder-structure)
@@ -56,6 +57,18 @@ The informal service economy in South Asia relies on highly fragmented and unrel
 * **Exclusion of Low-Literacy Users:** Complex forms and English-centric layouts exclude typical users.
 
 **KaamYaab** addresses this by automating the entire service lifecycle using a **Unified Conversational Agent**. Customers can type or speak naturally in **Urdu, English, Roman Urdu, or mixed code-switched text**, and KaamYaab handles the rest — parsing intentions, matching the ideal provider via a 10-factor composite score, managing prices dynamically, booking the service, tracking en-route status, collecting reviews, and mediating disputes autonomously.
+
+---
+
+## Screenshots
+
+| Language Selection | Role Selection | Customer Sign-Up | AI Chat Search | Surge Pricing |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="assets/screenshots/01-language-selection.jpg" alt="Language Selection" width="160"> | <img src="assets/screenshots/02-role-selection.jpg" alt="Role Selection" width="160"> | <img src="assets/screenshots/03-customer-signup.jpg" alt="Customer Sign-Up" width="160"> | <img src="assets/screenshots/04-ai-chat-search.jpg" alt="AI Chat Search" width="160"> | <img src="assets/screenshots/05-surge-pricing.jpg" alt="Surge Pricing" width="160"> |
+
+| AI Worker Match | DNA Score & Booking | 7-Step Agent Pipeline | Provider Dashboard | Provider Notifications |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="assets/screenshots/06-ai-worker-match.jpg" alt="AI Worker Match" width="160"> | <img src="assets/screenshots/07-dna-score-booking.jpg" alt="DNA Score and Booking" width="160"> | <img src="assets/screenshots/08-agentic-pipeline.jpg" alt="7-Step Agent Pipeline" width="160"> | <img src="assets/screenshots/09-provider-dashboard.jpg" alt="Provider Dashboard" width="160"> | <img src="assets/screenshots/10-provider-notifications.jpg" alt="Provider Notifications" width="160"> |
 
 ---
 
